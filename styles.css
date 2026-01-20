@@ -1,0 +1,374 @@
+/* БАЗА */
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #111111;
+  color: #ffffff;
+}
+
+/* ===== ГЛАВНАЯ СТРАНИЦА ===== */
+.hero {
+  min-height: 100vh;
+  position: relative;
+  background: url('image.png') center/cover no-repeat;
+
+  line-height: 1.8; /* делаем текст воздушнее, не слипается */
+  font-size: 24px; /* при необходимости можно подкорректировать */
+  text-align: center; /* выравнивание по центру */
+}
+
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), #111111 85%);
+}
+
+.hero-content {
+  position: relative;
+  padding: 220px 8%; /* отступы сверху вправо и влево */
+  color: #ffffff;
+}
+
+.btn {
+  background: #067715;
+  padding: 14px 28px;
+  border-radius: 30px;
+  color: white;
+  text-decoration: none;
+}
+
+.btn-outline {
+  border: 1px solid white;
+  padding: 14px 28px;
+  border-radius: 30px;
+  color: white;
+  text-decoration: none;
+}
+
+/* СЕКЦИИ */
+.section {
+  padding: 1px 8% 100px 8%;
+  font-size: 20px;
+}
+
+
+
+/* ТАБЫ */
+.tabs {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.tab {
+  padding: 16px 28px;
+  border-radius: 24px;
+  border: none;
+  cursor: pointer;
+  color: #000000;
+}
+
+.tab.active {
+  background: #036d15;
+  color: rgb(255, 255, 255);
+}
+
+/* ПРОЕКТЫ */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+}
+
+.project {
+  background: #cfcfcf;
+  padding: 24px;
+  color: #111;
+  border-radius: 20px;
+  animation: fadeUp 0.5s ease;
+}
+
+.project a {
+  text-decoration: none;
+  color: #276b51;
+  font-weight: 600;
+}
+
+.project a:hover {
+  text-decoration: underline;
+}
+/* WHY */
+
+.accent h2 {
+  color: #27b13e;
+}
+.why-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 32px;
+}
+
+.why-card {
+  background: white;
+  padding: 30px;
+  border-radius: 24px;
+  color: #3d3d3d;
+}
+
+/* ===== КАЛЬКУЛЯТОР ===== */
+.calculator {
+  max-width: 770px;
+  margin-top: 20px;
+  background: #cfcfcf;
+  padding: 48px;
+  border-radius: 28px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  
+}
+.calcc {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0), #18181896 85%);
+}
+
+.calc-grid {
+  display: grid;
+  flex-direction: column;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  
+}
+.calculator h2 {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  font-size: 22px;
+  color: #222;
+
+}
+
+.calculator label {
+  font-weight: 500;
+  color: #444;
+}
+
+.calculator select,
+.calculator textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  resize: vertical;
+  background-color: #cfcfcf;
+  border: 1px solid #b3b3b3;
+}
+
+.calculator textarea {
+  min-height: 120px;
+  
+}
+
+
+.calculator button {
+  margin-top: 10px;
+  padding: 16px;
+  border-radius: 999px;
+  border: none;
+  background: #036d15;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.calculator button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(5, 78, 24, 0.35);
+}
+
+#calcResult {
+  padding: 20px;
+  background: #f5f6ff10;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 1.6;
+  margin-top: 20px;
+  border-radius: 28px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  max-height: 500px;      /* фиксируем высоту блока */
+  overflow-y: auto;       /* добавляем скролл если текста много */
+}
+
+.calculator button[data-tooltip]:hover::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #036d15;
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+  font-size: 14px;
+  pointer-events: none;
+  opacity: 1;
+}
+.calculator button[data-tooltip]::after {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.calculator button[data-tooltip]:hover::after {
+  opacity: 1;
+}
+.calculator {
+  position: relative; /* для tooltip */
+}
+
+/* ===== КОНТАКТЫ ===== */
+
+.contact-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+
+  flex-wrap: wrap;
+}
+
+.contact-btn {
+  padding: 16px 28px;
+  margin-bottom: 40px;
+  margin-top: 30px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.25s ease;
+}
+
+.contact-btn.tg {
+  background: #2aabee;
+  color: white;
+}
+.contact-btn.number {
+  background: #4f8fb100;
+  color: white;
+  border: 1px solid #036d15;
+}
+
+.contact-btn.number.copied {
+  background-color: #036d15; /* зелёный */
+  color: white;
+}
+
+.contact-btn.mail {
+  background: linear-gradient(#e03206, #b39805);
+  color: rgb(255, 255, 255);
+}
+
+.contact-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ===== АДАПТИВ ===== */
+
+/* Планшет: до 1024px */
+@media (max-width: 1024px) {
+  body {
+    font-size: 15px;
+  }
+
+  .calculator {
+    padding: 32px;
+    max-width: 90%;
+  }
+
+  .calculator button {
+    padding: 14px;
+  }
+
+  .contact-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .contact-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .project-section {
+    padding: 20px;
+  }
+
+  .project-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Телефон: до 600px */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+
+  header h1 {
+    font-size: 24px;
+  }
+
+  .calculator {
+    padding: 20px;
+  }
+
+  .calculator select,
+  .calculator textarea {
+    font-size: 14px;
+  }
+
+  .calculator button {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .contact-buttons {
+    gap: 12px;
+  }
+
+  .contact-btn {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .project-card {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .why-me {
+    padding: 20px;
+    font-size: 14px;
+  }
+}
+
+/* Общие улучшения адаптива */
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  width: 95%;
+  margin: 0 auto;
+}

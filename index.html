@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Varvara — Web / Bots / Apps</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <!-- Шрифт -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1 class="animate-in">
+      Я делаю сайты, ботов и приложения,<br>
+      которые приносят деньги
+    </h1>
+    <p class="animate-in delay-1">
+      Frontend + Backend. Логика, автоматизация, дизайн. Без воды.
+    </p>
+
+    <div class="hero-buttons animate-in delay-2">
+      <a href="#calculator" class="btn">Рассчитать проект</a>
+      <a href="#contacts" class="btn-outline">Связаться</a>
+    </div>
+  </div>
+</header>
+
+<!-- ЧТО Я ДЕЛАЮ -->
+<section class="section">
+  <h2>Что я делаю</h2>
+
+  <!-- Табы -->
+  <div class="tabs">
+    <button class="tab active" data-type="sites">Сайты</button>
+    <button class="tab" data-type="bots">Telegram-боты</button>
+    <button class="tab" data-type="webapps">Веб-приложения</button>
+    <button class="tab" data-type="desktop">Десктоп</button>
+  </div>
+
+  <!-- Проекты -->
+  <div class="projects">
+
+    <!-- САЙТЫ -->
+    <div class="project" data-type="sites">
+      <h3>Спортзал</h3>
+      <p>Tilda + HTML/CSS</p>
+      <a href="https://github.com/Varvara168/veb_/blob/main/gym.html" target="_blank">Открыть</a>
+    </div>
+
+    <div class="project" data-type="sites">
+      <h3>Сыроварня</h3>
+      <p>Премиум-сайт для покупателей</p>
+      <a href="http://dev.nasti.tilda.ws/" target="_blank">Открыть</a>
+    </div>
+
+    <div class="project" data-type="sites">
+      <h3>Загородный комплекс</h3>
+      <p>Адаптив + заявки</p>
+      <a href="https://github.com/Varvara168/veb_/blob/main/country%20complex.htm" target="_blank">Открыть</a>
+    </div>
+
+    <!-- WEB -->
+    <div class="project" data-type="webapps">
+      <h3>Мессенджер</h3>
+      <p>Backend + Frontend</p>
+      <a href="https://github.com/Varvara168/messenger_chat" target="_blank">GitHub</a>
+    </div>
+
+    <div class="project" data-type="webapps">
+      <h3>AI-чат</h3>
+      <p>FastAPI + UI</p>
+      <a href="https://github.com/Varvara168/python-pet-project-fastapi-ai" target="_blank">GitHub</a>
+    </div>
+
+    <!-- DESKTOP -->
+    <div class="project" data-type="desktop">
+      <h3>Планер</h3>
+      <p>Windows / Desktop</p>
+      <a href="https://github.com/Varvara168/planner_desk" target="_blank">GitHub</a>
+    </div>
+
+    <div class="project" data-type="desktop">
+      <h3>C# Калькулятор</h3>
+      <p>UI + логика</p>
+      <a href="https://github.com/Varvara168/calculator" target="_blank">GitHub</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ПОЧЕМУ СО МНОЙ -->
+<section class="section accent">
+  <h2>Почему со мной удобно работать</h2>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <h4>Я думаю как бизнес</h4>
+      <p>Мне важно, чтобы сайт или бот приносил результат, а не просто «был».</p>
+    </div>
+
+    <div class="why-card">
+      <h4>Чёткие этапы</h4>
+      <p>Вы заранее знаете, что будет сделано, за что платите и в какие сроки.</p>
+    </div>
+
+    <div class="why-card">
+      <h4>Без пропаданий</h4>
+      <p>Всегда на связи, фиксирую договорённости и довожу проекты до конца.</p>
+    </div>
+
+    <div class="why-card">
+      <h4>Оптимизация бюджета</h4>
+      <p>Если можно сделать проще и дешевле — я предложу.</p>
+    </div>
+  </div>
+</section>
+
+<!-- КАЛЬКУЛЯТОР -->
+<section id="calculator" class="section calcc">
+  <h2>Рассчитать стоимость проекта</h2>
+
+  <div class="calc-grid">
+    <div class="calculator">
+      <label>Тип проекта</label>
+      <select id="projectType">
+        <option value="site">Сайт</option>
+        <option value="bot">Telegram-бот</option>
+        <option value="webapp">Веб-приложение</option>
+      </select>
+
+      <label>Опишите задачу</label>
+      <textarea id="tz" placeholder="Что нужно сделать, для кого, какие функции"></textarea>
+
+      <button onclick="calculate()" data-tooltip="Эта функция будет реализована в следующей версии">
+        Рассчитать
+      </button>
+
+
+      
+    </div>
+    <div id="calcResult"></div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<div class="contact-buttons">
+  <a href="https://t.me/God_mai" target="_blank" class="contact-btn tg">
+    Написать в Telegram
+  </a>
+
+  <a href="https://mail.yandex.ru/compose/?to=sibyakovaV2007@yandex.ru&subject=Тема&body=Здравствуйте, я хочу обсудить проект" target="_blank" class="contact-btn mail">
+    Написать на Email
+  </a>
+  <a href="#" class="contact-btn number" onclick="copyPhone()">
+    Позвонить
+  </a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
